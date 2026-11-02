@@ -4659,6 +4659,16 @@
 "set": null,
 "stats": "mv"
 },
+"270539": {
+"armor": "cloth",
+"day": "2026-11-02",
+"effects": {},
+"ilvl": 259,
+"name": "Venomous Aspirant's Cape",
+"set": null,
+"slot": "",
+"stats": "mv"
+},
 "270540": {
 "day": "2026-10-13",
 "ilvl": 259,
@@ -6617,10 +6627,13 @@
 "stats": "ch"
 },
 "272255": {
-"day": "2026-10-13",
+"armor": "plate",
+"day": "2026-11-02",
+"effects": {},
 "ilvl": 206,
 "name": "Pledgebearer's Cuirass",
 "set": null,
+"slot": "chest",
 "stats": "hv"
 },
 "272256": {
@@ -7216,6 +7229,16 @@
 "set": null,
 "slot": "head",
 "stats": "hm"
+},
+"284846": {
+"armor": "",
+"day": "2026-11-02",
+"effects": {},
+"ilvl": 298,
+"name": "Venomous Gladiator's Smasher",
+"set": null,
+"slot": "",
+"stats": "mv"
 },
 "de:244609": {
 "day": "2026-10-19",
