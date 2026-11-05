@@ -3477,10 +3477,15 @@
 "stats": ""
 },
 "251884": {
-"day": "2026-10-13",
+"armor": "",
+"day": "2026-11-05",
+"effects": {
+"2": "Abyss Sabre applies twice as many Void Tears to your target."
+},
 "ilvl": 197,
 "name": "Abyss Sabre",
 "set": "Torment's Duality",
+"slot": "",
 "stats": "hm"
 },
 "252258": {
@@ -7046,6 +7051,16 @@
 "set": null,
 "slot": "",
 "stats": "ch"
+},
+"275523": {
+"armor": "cloth",
+"day": "2026-11-05",
+"effects": {},
+"ilvl": 100,
+"name": "Preyhunter's Sleek Capelet",
+"set": null,
+"slot": "",
+"stats": "hm"
 },
 "275526": {
 "armor": "",
