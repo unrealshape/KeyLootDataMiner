@@ -1461,13 +1461,13 @@
 },
 "237838": {
 "armor": "",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 197,
 "name": "Magister's Ritual Knife",
 "set": null,
 "slot": "",
-"stats": "cm"
+"stats": "hm"
 },
 "237839": {
 "armor": "",
@@ -2013,13 +2013,13 @@
 },
 "244565": {
 "armor": "mail",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 197,
 "name": "Thalassian Competitor's Chain Girdle",
 "set": null,
 "slot": "",
-"stats": "mv"
+"stats": "ch"
 },
 "244566": {
 "armor": "mail",
@@ -2032,15 +2032,18 @@
 "stats": "hv"
 },
 "244567": {
-"day": "2026-10-13",
+"armor": "mail",
+"day": "2026-11-30",
+"effects": {},
 "ilvl": 197,
 "name": "Thalassian Competitor's Chain Grips",
 "set": null,
-"stats": "hm"
+"slot": "",
+"stats": "cv"
 },
 "244568": {
 "armor": "mail",
-"day": "2026-10-26",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 197,
 "name": "Thalassian Competitor's Chain Cuffs",
@@ -2229,7 +2232,7 @@
 },
 "244610": {
 "armor": "mail",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {
 "2": "Your spells and abilities can beseech the World Trees for a fragment of their power, granting you 35 of a random secondary stat for 15 sec."
 },
@@ -2273,13 +2276,13 @@
 },
 "244745": {
 "armor": "mail",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 197,
 "name": "Aetherlume Vision Shroud",
 "set": null,
 "slot": "head",
-"stats": "v"
+"stats": "m"
 },
 "244746": {
 "armor": "plate",
@@ -2400,7 +2403,7 @@
 },
 "246304": {
 "armor": "",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 90,
 "name": "Darkmoon Dominion: Hunt",
@@ -4141,7 +4144,7 @@
 },
 "268242": {
 "armor": "cloth",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 219,
 "name": "Errant Scrollsage's Hood",
@@ -4740,7 +4743,7 @@
 },
 "270580": {
 "armor": "cloth",
-"day": "2026-10-18",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 298,
 "name": "Venomous Gladiator's Shawl",
@@ -4749,10 +4752,13 @@
 "stats": "mv"
 },
 "270587": {
-"day": "2026-10-13",
+"armor": "",
+"day": "2026-11-30",
+"effects": {},
 "ilvl": 298,
 "name": "Venomous Gladiator's Necklace",
 "set": null,
+"slot": "",
 "stats": "hv"
 },
 "270589": {
@@ -4897,6 +4903,16 @@
 "set": null,
 "slot": "",
 "stats": "hv"
+},
+"270823": {
+"armor": "",
+"day": "2026-11-30",
+"effects": {},
+"ilvl": 298,
+"name": "Venomous Gladiator's Incisors",
+"set": null,
+"slot": "",
+"stats": "mv"
 },
 "270834": {
 "armor": "",
@@ -6606,7 +6622,7 @@
 },
 "272250": {
 "armor": "mail",
-"day": "2026-10-29",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 206,
 "name": "Galerider's Gaze",
@@ -6750,7 +6766,7 @@
 },
 "272269": {
 "armor": "",
-"day": "2026-10-29",
+"day": "2026-11-30",
 "effects": {},
 "ilvl": 206,
 "name": "Soulsealer's Headstone",
@@ -6809,10 +6825,13 @@
 "stats": "mv"
 },
 "272283": {
-"day": "2026-10-13",
+"armor": "",
+"day": "2026-11-30",
+"effects": {},
 "ilvl": 206,
 "name": "Swordsman's Emanation",
 "set": null,
+"slot": "",
 "stats": "ch"
 },
 "273649": {
